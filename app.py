@@ -4,7 +4,7 @@ import time
 
 # --- PAGE CONFIG (Spoiler-free title & icon for link previews and browser tabs) ---
 st.set_page_config(
-    page_title="Fizakif Official Portal ✨",
+    page_title="My Kaju Katli ✨",
     page_icon="💜",
     layout="centered",
     initial_sidebar_state="collapsed"
@@ -409,7 +409,7 @@ if not st.session_state.entered_app:
     st.markdown("""
         <div class="landing-card">
             <div class="landing-heart">💜</div>
-            <div class="landing-heading">Hey Fizza, My Love</div>
+            <div class="landing-heading">Hello My Kaju Katli Wifey 💜</div>
             <p class="landing-text">
                 I put together a small surprise just for you today. It has a few cute things, 
                 a little bit of fun, and everything that makes <b>Fizakif</b> so close to my heart.
