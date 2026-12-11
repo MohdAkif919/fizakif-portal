@@ -409,7 +409,7 @@ if not st.session_state.entered_app:
     st.markdown("""
         <div class="landing-card">
             <div class="landing-heart">💜</div>
-            <div class="landing-heading">To my kaju katli wife, Fizza 💜</div>
+            <div class="landing-heading">To my sweetest kaju katli, Fizza 💜</div>
             <p class="landing-text">
                 I put together a small surprise just for you today. It has a few cute things, 
                 a little bit of fun, and everything that makes <b>Fizakif</b> so close to my heart.
